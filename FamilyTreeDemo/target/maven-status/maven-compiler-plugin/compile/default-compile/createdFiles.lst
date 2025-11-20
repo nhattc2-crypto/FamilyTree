@@ -1,0 +1,4 @@
+controller\LoginServlet.class
+com\mycompany\familytreedemo\JakartaRestConfiguration.class
+com\mycompany\familytreedemo\resources\JakartaEE10Resource.class
+controller\LogoutServlet.class
